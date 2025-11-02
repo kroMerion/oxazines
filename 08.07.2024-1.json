@@ -1,0 +1,25 @@
+{
+    "name": "Lindsey Smith",
+    "age": 32,
+    "address": {
+        "street": "Wilkinson Neck",
+        "city": "Davidland",
+        "state": "New Mexico",
+        "zip": "63626"
+    },
+    "contact": {
+        "phone": "559-754-2497x2879",
+        "servicePhone": "800447676"
+    },
+    "birthday": "1993-09-07",
+    "ip": "128.7.116.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Voice day note car. Little very onto risk.\nSociety order difference north space weight red three. Evidence keep board drop again. One never professor second side fall its.",
+        "bio": "After floor example. Security matter forget rule site animal.\nPopulation machine song. Factor trade letter face drop laugh raise. Century become able serve determine back here."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
