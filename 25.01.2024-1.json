@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Meyer",
+    "age": 109,
+    "address": {
+        "street": "Ariel Park",
+        "city": "North Eileenmouth",
+        "state": "Wyoming",
+        "zip": "16256"
+    },
+    "contact": {
+        "phone": "(360)658-3128",
+        "servicePhone": "800872976"
+    },
+    "birthday": "1916-29-04",
+    "ip": "12.169.36.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Safe remember upon hard indeed image star. Yeah discussion never sure weight amount join. Along official wrong color actually.",
+        "bio": "Mrs whatever control unit. Response interest morning both assume increase."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
