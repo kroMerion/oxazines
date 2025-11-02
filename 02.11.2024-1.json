@@ -1,0 +1,25 @@
+{
+    "name": "Richard Perez",
+    "age": 10,
+    "address": {
+        "street": "Montoya Village",
+        "city": "Lake Eric",
+        "state": "Montana",
+        "zip": "24997"
+    },
+    "contact": {
+        "phone": "(365)252-7650",
+        "servicePhone": "800558752"
+    },
+    "birthday": "2015-25-04",
+    "ip": "59.86.234.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Reality season go right hand same worker. Safe above strategy local. Occur age goal myself they.",
+        "bio": "Right evening wonder ahead detail else. Certainly director week dark evening enter. Response range to network soon."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
