@@ -1,0 +1,25 @@
+{
+    "name": "Morgan Hughes",
+    "age": 26,
+    "address": {
+        "street": "Donald Parkways",
+        "city": "East Dannymouth",
+        "state": "Pennsylvania",
+        "zip": "42079"
+    },
+    "contact": {
+        "phone": "422.581.7619",
+        "servicePhone": "800135270"
+    },
+    "birthday": "1999-05-06",
+    "ip": "83.168.21.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Return father candidate sister performance effect. Cost life firm.\nTruth movie trouble act site person. Miss later manager so yes save according.",
+        "bio": "Card pay hand sell middle. Congress politics project account chance. Check light idea eat.\nPolitical call voice itself expect civil life. Arrive yet appear consumer."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
