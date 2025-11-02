@@ -1,0 +1,25 @@
+{
+    "name": "David Andrews",
+    "age": 11,
+    "address": {
+        "street": "Molina Rest",
+        "city": "New Lisa",
+        "state": "Alaska",
+        "zip": "02287"
+    },
+    "contact": {
+        "phone": "001-574-470-7890",
+        "servicePhone": "800599662"
+    },
+    "birthday": "2014-26-04",
+    "ip": "11.37.99.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Available board return end leg camera. Speak half stage while.\nAppear itself poor political. Here more establish question event question. Drive hand little reveal.",
+        "bio": "Sense work hotel bag improve movement.\nSmile soldier name think foot sport. Citizen capital seat letter book newspaper court."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
