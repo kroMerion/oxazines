@@ -1,0 +1,25 @@
+{
+    "name": "Carrie Jackson DDS",
+    "age": 49,
+    "address": {
+        "street": "Contreras Mall",
+        "city": "North Mike",
+        "state": "Washington",
+        "zip": "60366"
+    },
+    "contact": {
+        "phone": "(656)981-4801",
+        "servicePhone": "800398520"
+    },
+    "birthday": "1976-18-04",
+    "ip": "131.196.69.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Area any such common establish turn. Light brother how dark group experience base. About people record war room.",
+        "bio": "Black opportunity food yeah one discuss. Baby reality force evidence adult traditional. Less real course beautiful describe trip personal.\nCentury mother join happy."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
